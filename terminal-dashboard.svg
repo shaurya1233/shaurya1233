@@ -1,1 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t"><title id="t">Terminal identity dashboard</title><rect width="1200" height="340" rx="14" fill="#080c11" stroke="#39ff14" stroke-opacity=".5"/><path d="M0 48h1200" stroke="#26333d"/><circle cx="28" cy="24" r="5" fill="#39ff14"/><circle cx="47" cy="24" r="5" fill="#00f5ff"/><circle cx="66" cy="24" r="5" fill="#9d4edd"/><text x="95" y="29" fill="#8b949e" font-family="monospace" font-size="12">sha urya@workspace — identity.runtime</text><g font-family="monospace" font-size="19"><text x="48" y="100" fill="#39ff14">$ whoami</text><text x="48" y="139" fill="#f4f7fa">SHAURYA MITTAL / @shaurya1233</text><text x="48" y="185" fill="#39ff14">$ focus --current</text><text x="48" y="224" fill="#00f5ff">WEB DEVELOPMENT · AI · TECHNOLOGY</text><text x="48" y="270" fill="#39ff14">$ philosophy</text><text x="48" y="309" fill="#8b949e">LEARN → BUILD → REFINE</text></g><path d="M840 85v205" stroke="#26333d"/><g font-family="monospace" font-size="13"><text x="885" y="112" fill="#8b949e">SYSTEM STATE</text><text x="885" y="150" fill="#39ff14">● ONLINE / LEARNING</text><text x="885" y="196" fill="#8b949e">WORK MODE</text><text x="885" y="232" fill="#00f5ff">EXPERIMENTAL</text><text x="885" y="278" fill="#8b949e">BUILD WITH INTENT_</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
+  <title id="title">Identity runtime dashboard</title>
+  <desc id="desc">Static terminal-inspired profile card showing the owner's name, handle, role, interests, and working philosophy.</desc>
+  <rect x="2" y="2" width="996" height="556" rx="10" fill="#080D12" stroke="#24414B" stroke-width="2"/>
+  <path d="M2 56H998" stroke="#24414B"/>
+  <circle cx="34" cy="29" r="6" fill="#FF637D"/><circle cx="58" cy="29" r="6" fill="#FFC857"/><circle cx="82" cy="29" r="6" fill="#7CFF9B"/>
+  <text x="500" y="35" text-anchor="middle" fill="#7E8995" font-family="monospace" font-size="14" letter-spacing="2">IDENTITY.RUNTIME / SHAURYA1233</text>
+  <text x="54" y="106" fill="#39FF14" font-family="monospace" font-size="16">$ whoami --profile</text>
+  <text x="54" y="160" fill="#F4F7FA" font-family="system-ui,sans-serif" font-size="32" font-weight="600">SHAURYA MITTAL</text>
+  <text x="54" y="194" fill="#00F5FF" font-family="monospace" font-size="16">@shaurya1233</text>
+  <path d="M54 226H946" stroke="#233743"/>
+  <g font-family="monospace" font-size="16">
+    <text x="54" y="278" fill="#7E8995">ROLE</text><text x="270" y="278" fill="#F4F7FA">Independent Developer</text>
+    <text x="54" y="328" fill="#7E8995">FOCUS</text><text x="270" y="328" fill="#F4F7FA">Web / Software / AI / Technology</text>
+    <text x="54" y="378" fill="#7E8995">MODE</text><text x="270" y="378" fill="#39FF14">LEARN  →  BUILD  →  REFINE</text>
+    <text x="54" y="428" fill="#7E8995">VALUES</text><text x="270" y="428" fill="#F4F7FA">Clarity / Craft / Curiosity / Access</text>
+  </g>
+  <path d="M54 466H946" stroke="#233743"/>
+  <text x="54" y="514" fill="#00F5FF" font-family="monospace" font-size="14">DIRECTIVE: MAKE THE USEFUL. MAKE IT UNDERSTANDABLE. MAKE IT BEAUTIFUL.</text>
+  <circle cx="920" cy="508" r="4" fill="#39FF14"/>
+</svg>

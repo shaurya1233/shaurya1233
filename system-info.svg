@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="210" viewBox="0 0 700 210"><rect width="700" height="210" rx="12" fill="#080c11" stroke="#00f5ff" stroke-opacity=".5"/><g font-family="monospace" font-size="15"><text x="25" y="42" fill="#39ff14">SYSTEM.INFO</text><text x="25" y="85" fill="#8b949e">OPERATOR</text><text x="200" y="85" fill="#f4f7fa">SHAURYA MITTAL</text><text x="25" y="120" fill="#8b949e">INTERESTS</text><text x="200" y="120" fill="#00f5ff">WEB / AI / TECHNOLOGY</text><text x="25" y="155" fill="#8b949e">DIRECTIVE</text><text x="200" y="155" fill="#39ff14">LEARN → BUILD → REFINE</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+  <title id="title">Repository information panel</title>
+  <desc id="desc">A static project panel identifying this repository as the GitHub profile and portfolio system.</desc>
+  <rect x="1" y="1" width="998" height="328" rx="8" fill="#090D12" stroke="#243D49"/>
+  <path d="M1 50H999" stroke="#243D49"/>
+  <text x="28" y="33" fill="#39FF14" font-family="monospace" font-size="14">REPOSITORY / PUBLIC IDENTITY</text>
+  <text x="28" y="105" fill="#F4F7FA" font-family="system-ui,sans-serif" font-size="35" font-weight="600">PROFILE + PORTFOLIO</text>
+  <text x="29" y="144" fill="#7E8995" font-family="monospace" font-size="14">github.com / shaurya1233 / shaurya1233</text>
+  <g font-family="monospace" font-size="13">
+    <text x="30" y="207" fill="#00F5FF">README</text><text x="30" y="236" fill="#B4BEC9">GitHub-native profile identity</text>
+    <text x="355" y="207" fill="#00F5FF">WEBSITE</text><text x="355" y="236" fill="#B4BEC9">Independent static portfolio</text>
+    <text x="680" y="207" fill="#00F5FF">ASSETS</text><text x="680" y="236" fill="#B4BEC9">Original local SVG system</text>
+  </g>
+  <path d="M28 272H972" stroke="#233743"/>
+  <text x="28" y="302" fill="#7E8995" font-family="monospace" font-size="12">NO FABRICATED METRICS  ·  NO TRACKING PIXELS  ·  NO PRIVATE CREDENTIALS</text>
+</svg>

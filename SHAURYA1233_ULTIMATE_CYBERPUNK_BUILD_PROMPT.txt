@@ -1,0 +1,891 @@
+SHAURYA1233 — THE ULTIMATE CYBERPUNK PROFILE & PORTFOLIO TRANSFORMATION
+MASTER BUILD PROMPT • GOD MODE / CYBERPUNK ASCENSION
+
+============================================================
+0. EXECUTION ORDER — READ THIS BEFORE BUILDING
+============================================================
+
+You are being commissioned to redesign and technically rebuild an existing GitHub profile repository. This is not a request for generic advice, a visual mockup, a README snippet, or a collection of disconnected code examples. You must inspect the existing project, improve it, create all required files, test what can genuinely be tested, and deliver a complete downloadable ZIP archive.
+
+PRIMARY OWNER: SHAURYA MITTAL
+GITHUB USERNAME: shaurya1233
+GITHUB PROFILE: https://github.com/shaurya1233
+PROFILE REPOSITORY: https://github.com/shaurya1233/shaurya1233
+EXPECTED GITHUB PAGES URL: https://shaurya1233.github.io/shaurya1233/
+PROJECT CODENAME: GOD MODE — CYBERPUNK ASCENSION
+
+MANDATORY FINAL ARCHIVE NAME:
+SHAURYA1233_GOD_MODE_CYBERPUNK.zip
+
+MANDATORY ADDITIONAL PROMPT/BUILD REPORT DELIVERABLES:
+- README.md, complete and ready for the profile repository.
+- A complete, independent portfolio website.
+- All required local assets and documentation.
+- FILE_INVENTORY.md.
+- QUALITY_CONTROL.md.
+- INSTALLATION_GUIDE.md.
+- A ZIP containing the finished repository, not merely a link to a folder or a source-code excerpt.
+
+ABSOLUTE RULE: DO NOT STOP AFTER WRITING README.md. Complete the website, assets, documentation, verification and ZIP packaging.
+
+Work in a careful, staged manner. Do not sacrifice actual functionality for decorative effects. Visual excellence and technical correctness are both mandatory. Do not claim any action, test, deployment, browser verification, external-service availability or result that you did not actually perform.
+
+============================================================
+1. EXISTING PROJECT CONTEXT — PRESERVE, AUDIT, THEN IMPROVE
+============================================================
+
+The GitHub profile repository already exists. Do not instruct the owner to create a second repository. Work on the existing project files supplied with this task, or on the repository snapshot that is explicitly made available to you.
+
+The current repository is associated with the exact GitHub username and repository name:
+shaurya1233 / shaurya1233
+
+The current profile already contains a README and a number of website, SVG and documentation files. The visible repository screenshots show files such as README.md, index.html, style.css, CHANGELOG.md, CONTRIBUTING.md, INSTALLATION_GUIDE.md, QUALITY_CONTROL.md, FILE_INVENTORY.md and several SVG illustrations. The actual file layout may be flat or may differ from the ideal structure below. You MUST inspect the real file tree and file contents before changing paths.
+
+IMPORTANT OBSERVATION FROM THE PROVIDED PROFILE SCREENSHOTS:
+The current profile has a recognizable dark developer-dashboard direction, but several images visibly render as broken-image placeholders. Examples include parts of the top banner, welcome artwork, developer avatar, technology artwork, contribution visuals/trophies, project preview, GitHub/footer artwork and final thank-you artwork. The exact broken URLs and files must be identified from the real README and repository contents. Do not assume every example listed here is still broken; verify each one.
+
+The current README also appears visually dense in places. The redesigned version must feel more intentional, better balanced, more premium and easier to scan. Avoid simply adding more images, badges and statistics. Remove visual clutter where necessary.
+
+FIRST ACTIONS:
+1. Inspect every supplied file and recursively inventory the repository.
+2. Read the complete existing README.md, index.html, style.css and any JavaScript file that exists.
+3. Inspect each SVG and image asset; determine whether it is valid, useful, duplicated, outdated or broken.
+4. Locate every image reference in README.md and every asset reference in the website.
+5. Record the original file tree before making changes.
+6. Preserve useful writing, correct identity details and working features.
+7. Repair or replace broken references instead of hiding them behind alt text.
+8. If an important file is missing, create it and connect it correctly.
+9. Avoid destructive changes. Do not delete valuable work without a clear reason and document any removals or replacements.
+10. Do not pretend that an image or source file exists merely because an old README refers to it.
+
+If the repository contents are not available to you, do not invent an inspection. Build a clean, self-contained replacement from the known context, clearly label it as a replacement build, and report that existing files could not be audited. Do not claim the result is a verified patch to the live GitHub repository.
+
+============================================================
+2. IDENTITY, TONE AND CONTENT ACCURACY
+============================================================
+
+Use only the following known identity information unless additional information is explicitly supplied by the owner:
+
+Display name: Shaurya Mittal
+GitHub handle: @shaurya1233
+Role: Independent Developer
+Descriptor: Web Developer • AI & Technology Enthusiast
+Interests: Web experiences, software, AI tools, practical technology, learning and building projects.
+
+The tone should communicate curiosity, craft, ambition, thoughtful engineering and a distinctive digital identity. It should not invent seniority, employment, clients, awards, degrees, certifications, years of experience, professional mastery or commercial results.
+
+Do not claim that the owner is an expert in a technology unless the owner has explicitly confirmed that claim. Use honest wording such as “exploring”, “building with”, “currently learning”, “interested in” or “working on” where appropriate.
+
+Do not invent:
+- Real projects that do not exist.
+- Client names, testimonials or partnerships.
+- Download counts, visitor totals or user numbers.
+- GitHub stars, followers, commits, contribution counts or streaks.
+- Professional qualifications or job titles beyond the supplied identity.
+- Email addresses, phone numbers, home addresses or other private contact details.
+- Social accounts that have not been supplied.
+- Sponsor links, funding handles or donation accounts.
+
+Use the actual public repository list only if it is accessible and can be checked. If it cannot be queried, provide a restrained “Selected Work” section that links to the profile’s repository list or uses clearly marked editable project entries. Do not describe fictional projects as completed work.
+
+Do not insert personal information inferred from an image, username or device. The only identity details to use are those explicitly provided above.
+
+============================================================
+3. CREATIVE DIRECTION — A LUXURY CYBERPUNK OPERATING SYSTEM
+============================================================
+
+Create a visual identity that feels like a carefully art-directed fusion of:
+- A luxury independent technology studio.
+- A cinematic futuristic operating system.
+- A refined developer terminal.
+- A high-end digital product portfolio.
+- A restrained cyberpunk city at night.
+- A precise, editorial design system.
+
+The result should feel mysterious, intelligent, elegant, technical, atmospheric and memorable. It must not look like a childish hacker game, a noisy gaming overlay, a random neon template, an unreadable terminal dump or an ordinary AI-generated profile page.
+
+CORE VISUAL PRINCIPLES:
+1. Strong composition before decoration.
+2. Premium typography before excessive effects.
+3. Spacious layout before dense information.
+4. Intentional colour hierarchy.
+5. Subtle animation rather than constant motion.
+6. Real project evidence rather than invented metrics.
+7. Consistent iconography and illustration style.
+8. Every visual element must have a purpose.
+9. The design must remain beautiful when images fail or external services are unavailable.
+10. Mobile readability is as important as desktop presentation.
+
+PREFERRED COLOUR SYSTEM:
+- Primary background: #050608
+- Secondary background: #090D12
+- Elevated panel: #0D141C
+- Deep panel: #101923
+- Neon green: #39FF14
+- Electric cyan: #00F5FF
+- Ultraviolet: #9D4EDD
+- Main text: #F4F7FA
+- Secondary text: #B4BEC9
+- Muted text: #7E8995
+- Border: rgba(150, 180, 200, 0.16)
+- Success: #7CFF9B
+- Warning: #FFC857
+- Error: #FF637D
+
+Use neon green as the main identity accent. Cyan should be a secondary technical accent. Purple should be used sparingly for depth and selected highlights. Do not give every word a glow. Avoid saturated multi-colour gradients behind long text.
+
+TYPOGRAPHY DIRECTION:
+- Primary display: Space Grotesk or a robust system sans-serif fallback.
+- Mono labels: JetBrains Mono or a robust monospace fallback.
+- Optional decorative display: Orbitron, used sparingly.
+- Body: readable system sans-serif.
+
+Remote fonts may not load in every environment. Always define attractive local/system fallbacks. Do not make the layout depend on a third-party font service.
+
+DESIGN LANGUAGE:
+- Fine-line borders.
+- Small technical labels.
+- Structured grid alignment.
+- A deliberate baseline and spacing scale.
+- restrained scanline or grid textures.
+- Light atmospheric glows.
+- Deep layered panels.
+- Selective terminal motifs.
+- Clear section numbers and editorial dividers.
+- Crisp icons with consistent stroke weight.
+- Carefully cropped, original vector illustrations.
+
+Avoid:
+- Emoji as the main icon system.
+- Excessive blinking cursors.
+- Huge neon headings that reduce readability.
+- Unnecessary animated backgrounds.
+- Too many pills, badges or tables.
+- Fake terminal commands that imply real system access.
+- Decorative controls that do nothing.
+- Fake loading bars or progress values.
+- Generic stock photos or copied artwork.
+
+============================================================
+4. EXPERIENCE ARCHITECTURE — TWO DISTINCT DESTINATIONS
+============================================================
+
+The project has two different public experiences. Keep their purpose clear:
+
+A. GITHUB PROFILE README
+The README.md in the profile repository is displayed directly on the GitHub profile. It must be built with GitHub-compatible Markdown and supported HTML. It is NOT a conventional website. GitHub does not execute arbitrary JavaScript or custom CSS in a README. Do not promise website-only effects inside the README.
+
+B. INDEPENDENT PORTFOLIO WEBSITE
+The index.html website is a separate experience. It may use the local CSS and JavaScript files, and it can be published through GitHub Pages. Keep the website independent from the README and do not confuse the two URLs.
+
+Use these destinations accurately:
+- GitHub profile: https://github.com/shaurya1233
+- Profile repository: https://github.com/shaurya1233/shaurya1233
+- Expected project website: https://shaurya1233.github.io/shaurya1233/
+
+The README should link to the website only if the website files and deployment configuration are present. The website should link back to the real GitHub profile and actual repositories.
+
+============================================================
+5. README.MD — THE PROFILE MASTERPIECE
+============================================================
+
+Design a visually compelling profile README that reads like a premium developer identity page, not a long list of badges.
+
+RECOMMENDED INFORMATION ARCHITECTURE:
+
+A. HERO / IDENTITY
+- One polished, custom-made header graphic.
+- Display name “SHAURYA MITTAL”.
+- Short role line: “Independent Developer · Web Developer · AI & Technology Enthusiast”.
+- A concise, thoughtful one- or two-sentence introduction.
+- Compact navigation links such as Portfolio, GitHub, Repositories and Contact, using only destinations that actually work.
+- No fake social links.
+
+B. SYSTEM IDENTITY PANEL
+- A compact terminal-inspired identity card.
+- Show only accurate information: display name, handle, current focus and working philosophy.
+- Make the terminal feel like an editorial illustration, not a fake live command console.
+- Use a preformatted text block or local SVG image only when it improves readability.
+
+C. ABOUT / CURRENT FOCUS
+- Brief human-readable introduction.
+- A few concise focus areas.
+- A clear statement of design and engineering values.
+- Avoid long autobiographical text and repeated claims.
+
+D. TECHNOLOGY / EXPLORATION
+- Separate technologies the owner is actively using from topics being explored, if that distinction is supported by the supplied material.
+- Use a small, consistent collection of icons or badges.
+- Do not imply mastery based on the presence of an icon.
+- Do not include a giant wall of colourful shields.
+
+E. SELECTED WORK
+- Use actual public repositories if verifiable.
+- Each featured project needs a real repository link, accurate description and optional screenshot.
+- If there is not enough verified project information, use a tasteful “Selected Repositories” link to GitHub rather than invented case studies.
+- Do not mark fictional projects “Live”, “Featured”, “Production” or “Complete”.
+
+F. GITHUB ACTIVITY / STATISTICS
+- Statistics are optional, not mandatory.
+- Use only services that can be verified and documented.
+- Never manually type a changing number as if it were live.
+- Do not invent totals, streaks, ranks or achievements.
+- Explain that third-party statistics may be delayed, unavailable, cached or rate-limited.
+- Give the section a graceful fallback if a remote card does not load.
+- If a service repeatedly returns broken images or has uncertain availability, remove it rather than keeping a broken placeholder.
+- A clean README without statistics is better than an unreliable dashboard.
+
+G. CONNECT / FOOTER
+- Link to the GitHub profile.
+- Add only contact routes the owner actually supplied and wants public.
+- If no contact method is supplied, use GitHub as the public contact point.
+- End with a short original sign-off and a custom footer illustration.
+
+README LAYOUT RULES:
+- Use concise sections and generous visual breathing room.
+- Keep content readable on narrow mobile screens.
+- Avoid complex multi-column tables for important content.
+- Limit large banners to a sensible width.
+- Add useful alt text to images.
+- Use exact path casing.
+- Prefer local artwork for the hero, section dividers and decorative illustrations.
+- Use relative repository paths such as ./assets/images/hero-banner.svg where valid.
+- Do not use paths that refer to files outside the repository.
+- Do not leave a Markdown image reference pointing to a file that is absent.
+- Do not use HTML attributes or CSS tricks that GitHub strips or ignores.
+- Do not embed script tags, event handlers, forms or interactive JavaScript in README.md.
+
+README IMAGE RULE:
+Every image reference must pass one of these checks:
+1. It points to a real local file that exists inside the final ZIP and has been validated; or
+2. It points to a real, stable, verified external image source that is documented and has a reasonable fallback.
+
+If neither condition is met, remove the image or replace it with an original local asset. Do not leave broken images merely because the old README contained them.
+
+============================================================
+6. CUSTOM ART DIRECTION AND ORIGINAL ASSET LIBRARY
+============================================================
+
+Create a coherent set of original graphics that look like one commissioned design system. Do not use copyrighted banners or copy another person's GitHub profile artwork.
+
+RECOMMENDED CUSTOM ASSETS:
+- A wide hero banner with a futuristic city/grid composition and SHAURYA MITTAL wordmark.
+- A compact identity emblem or monogram.
+- A restrained welcome graphic.
+- A small terminal panel illustration.
+- A custom footer/sign-off graphic.
+- Section divider artwork.
+- A subtle grid or ambient background for the website.
+- A portfolio preview or project-card image only when it represents an actual project.
+- A consistent set of custom technology-area icons.
+
+ART DIRECTION:
+- Use abstract architecture, fine geometric grids, data pathways, atmospheric light and technical line work.
+- The wordmark must be legible at mobile size.
+- Keep decorative elements away from essential text.
+- Use consistent proportions, strokes and corner treatment.
+- Do not overfill every asset with tiny text.
+- Provide both wide and compact variants when genuinely needed.
+
+SVG REQUIREMENTS:
+- Use valid XML/SVG structure.
+- Define viewBox and dimensions appropriately.
+- Use accessible titles/descriptions when relevant.
+- Avoid script elements, external font dependencies and remote image references in local SVGs.
+- Keep files reasonably small.
+- Use simple, robust SVG features.
+- Prefer static artwork for GitHub README compatibility.
+- Any animation must degrade gracefully to a good static frame.
+- Do not claim that animated SVGs will animate in every GitHub context.
+- Do not create many near-duplicate SVGs just to increase file count.
+
+If a PNG/WebP export is useful for browser performance or README compatibility, create it only when the rendering tool is available. Do not create a fake file with an image extension. If no raster-rendering tool is available, use validated local SVGs and state that raster exports were not generated.
+
+============================================================
+7. WEBSITE — A FULL, POLISHED PORTFOLIO EXPERIENCE
+============================================================
+
+Build a complete independent portfolio website using semantic HTML, modern CSS and plain JavaScript unless an existing framework is already present and justified. Do not introduce a build system or heavy dependency without a real benefit.
+
+PRIMARY WEBSITE OBJECTIVE:
+The website should communicate the owner's identity, interests, selected work and public GitHub presence in a visually distinctive but usable experience.
+
+REQUIRED SITE SECTIONS:
+1. Header and responsive navigation.
+2. Hero / first impression.
+3. Identity or short introduction.
+4. About and current focus.
+5. Skills / technologies being explored.
+6. Selected projects or repository links.
+7. GitHub activity or a simple profile CTA.
+8. Contact / connection section.
+9. Footer.
+
+HERO SECTION:
+- Strong, readable name treatment.
+- One direct role statement.
+- One concise value proposition.
+- A primary CTA to explore projects or portfolio content.
+- A secondary CTA to the GitHub profile.
+- Subtle original visual artwork.
+- Avoid fake “available for hire” claims unless requested.
+- Avoid fabricated terminal output or fake live telemetry.
+
+NAVIGATION:
+- Use a clear brand mark.
+- Add meaningful section links.
+- Provide a keyboard-operable mobile menu.
+- The menu must close after choosing a link and when Escape is pressed.
+- Reflect the menu state with aria-expanded and aria-controls.
+- Keep focus visible.
+- Do not trap keyboard focus unnecessarily.
+
+PROJECT SECTION:
+- Display actual verified projects or repository links.
+- A project card should have a title, truthful description, relevant technology labels only when known, and a working destination.
+- Do not invent screenshots or pretend a placeholder is a real product.
+- If there are not enough verified projects, use a “Browse repositories” section linked to the GitHub profile.
+- Do not add project filters unless there are enough genuine project categories to justify them.
+
+CONTACT SECTION:
+- Prefer a direct GitHub link when no public email has been supplied.
+- Do not create a form that pretends to send messages without a real backend.
+- If including a front-end-only form demo, label it honestly as a local validation/demo only and do not show “Message sent” unless a real delivery service returns success.
+- Do not store form data in local storage without a clear reason and notice.
+
+FOOTER:
+- Keep it compact and purposeful.
+- Show the GitHub profile link.
+- Use a small wordmark or signature.
+- Avoid fake copyright dates; use a sensible current-year method in the website if it is actually implemented, or omit the date.
+
+============================================================
+8. CSS — COMPLETE DESIGN SYSTEM, NOT PATCHWORK
+============================================================
+
+Create a clean, maintainable style.css file.
+
+REQUIRED CSS FOUNDATION:
+- CSS custom properties for colours, spacing, typography, borders, shadows, radii and motion.
+- A sensible reset or normalization layer.
+- Consistent container widths.
+- Reusable button styles.
+- Consistent panel/card styles.
+- Responsive type scale.
+- Carefully defined z-index layers.
+- Readable line lengths.
+- Clear focus states.
+- Responsive grid/flex layouts.
+- Mobile-first breakpoints.
+
+VISUAL COMPONENTS:
+- Header and navigation.
+- Hero typography and visual frame.
+- Small metadata labels.
+- Terminal-inspired panel.
+- Project cards.
+- Technology chips.
+- Divider rules.
+- CTA buttons.
+- Footer.
+
+MOTION:
+- Use short, subtle transitions for interaction.
+- Avoid continuous motion that distracts from reading.
+- Respect prefers-reduced-motion: reduce.
+- Do not use rapid flashing or intense strobing.
+- Do not animate layout properties unnecessarily when transforms or opacity are sufficient.
+- Ensure content remains visible when animations are disabled.
+
+RESPONSIVE REQUIREMENTS:
+- No horizontal overflow at 320 CSS pixels and above.
+- No clipped essential text.
+- Navigation usable by touch.
+- Buttons have generous touch targets.
+- Images scale within their containers.
+- Cards collapse cleanly into one column on small screens.
+- Desktop layout uses whitespace intentionally instead of stretching text across the entire viewport.
+
+PERFORMANCE:
+- Avoid enormous blur filters on large fixed backgrounds.
+- Avoid large external libraries for simple effects.
+- Avoid unnecessary layout shifts.
+- Set image dimensions or aspect ratios where appropriate.
+- Use local assets.
+- Load decorative assets in a way that does not block the main content.
+
+============================================================
+9. JAVASCRIPT — REAL, ACCESSIBLE INTERACTIONS ONLY
+============================================================
+
+Create a complete script.js that matches the actual HTML structure.
+
+POSSIBLE FEATURES, ONLY WHERE THEY ADD VALUE:
+- Responsive navigation toggle.
+- Smooth section navigation with sensible browser behaviour.
+- A restrained typing/reveal effect that never hides the main message.
+- Small scroll reveal effects with a no-JavaScript fallback.
+- Active navigation state if implemented accessibly.
+- A project filter only if genuine categories exist.
+- A theme switch only if both themes are genuinely designed and tested.
+
+FUNCTIONALITY RULES:
+- Every interactive control must do what its label says.
+- Avoid dead buttons and decorative controls that look interactive.
+- Use semantic buttons for actions and links for navigation.
+- Do not attach click handlers to non-interactive decorative elements.
+- Use event listeners safely and avoid global namespace pollution.
+- Guard optional elements before using them.
+- Avoid errors when a section or element is absent.
+- Keep JavaScript progressively enhanced: the website must still communicate its main information without JS.
+- Do not insert private keys, credentials, tokens or passwords.
+- Do not add analytics or tracking without clear disclosure and a real need.
+- Do not simulate a backend.
+
+TYPING EFFECT RULE:
+If a typing animation is used, the original full text must remain accessible to screen readers and users who disable motion. Do not make essential content appear only after an animation. Keep the effect slow and restrained.
+
+CONTACT FORM RULE:
+A static GitHub Pages website has no built-in form delivery backend. Do not pretend otherwise. Use a GitHub link or a mailto link only if a public email address is explicitly supplied. If a purely local form validation demo is included, label it clearly and never claim the message was sent.
+
+============================================================
+10. ACCESSIBILITY AND INCLUSIVE DESIGN
+============================================================
+
+Accessibility is a requirement, not an optional polish pass.
+
+Include:
+- Semantic landmarks: header, nav, main, section and footer.
+- Logical heading hierarchy.
+- Descriptive link text.
+- Useful alternative text for meaningful images.
+- Empty alt text for purely decorative images.
+- Keyboard-operable interactions.
+- Visible focus indicators.
+- Sufficient colour contrast for body text and controls.
+- Form labels if any form fields exist.
+- Reduced-motion support.
+- No information conveyed through colour alone.
+- No tiny essential text embedded in decorative images.
+- Correct aria attributes only where needed.
+
+Do not add redundant ARIA that conflicts with native HTML semantics. Use native HTML controls wherever possible.
+
+============================================================
+11. SEO, METADATA AND SHARING
+============================================================
+
+For the website, include sensible:
+- Document title.
+- Meta description.
+- Viewport metadata.
+- Theme colour.
+- Open Graph title, description and image only if the image exists at the deployed path.
+- A favicon only if a real favicon asset is included.
+- Canonical URL only if the deployment URL is confirmed and appropriate.
+
+Do not add keyword stuffing or misleading metadata. Do not claim first-place search rankings, “best SEO ever”, guaranteed search visibility, or guaranteed indexing. SEO configuration can improve clarity and eligibility; it cannot guarantee rankings.
+
+For the README, keep the visible heading and description human-focused. Do not add invisible keyword blocks.
+
+============================================================
+12. GITHUB PAGES AND PATH CORRECTNESS
+============================================================
+
+The website must be compatible with GitHub Pages for a project repository named shaurya1233.
+
+Expected address:
+https://shaurya1233.github.io/shaurya1233/
+
+Use relative asset paths that work under the repository subpath. Avoid assuming the website is hosted at the domain root. For example, prefer relative references such as:
+./style.css
+./script.js
+./assets/images/hero-banner.svg
+
+Do not use root-relative paths like /assets/... unless you have verified they work for this project-site deployment. Check all internal links and assets under the /shaurya1233/ path.
+
+Keep index.html at the deployment root unless the existing site has a deliberate build output directory and a valid Pages configuration. Include the CSS and JavaScript references correctly.
+
+Do not claim the website is live merely because the files are ready. GitHub Pages must be enabled in repository Settings → Pages and the deployment must succeed. Explain that the owner must complete this GitHub-side action if you cannot perform it.
+
+Do not request the owner's GitHub password or private access token. Never place credentials in the repository.
+
+============================================================
+13. EXTERNAL SERVICES, STATS AND PRIVACY
+============================================================
+
+External services are optional enhancements, not the foundation of the profile.
+
+If you use a statistics provider, contribution graph, visitor counter, trophy endpoint, typing SVG service or badge service:
+1. Verify the URL format and service availability where possible.
+2. Use the exact username shaurya1233.
+3. Do not fabricate a response or create a fake “live” card.
+4. Document the third-party provider and its limitations.
+5. Explain that third-party services can fail, change endpoints, rate-limit requests, cache stale data or stop operating.
+6. Provide a stable local fallback or remove the component.
+7. Do not add a visitor counter merely for decoration.
+8. Do not add tracking pixels without disclosure and a privacy reason.
+9. Do not create an account or register for a service on the owner's behalf.
+10. Do not claim real-time accuracy without evidence.
+
+A static local visual is preferable to a broken dynamic image. A profile with no statistics is acceptable and often more credible than a profile filled with unreliable metrics.
+
+============================================================
+14. REQUIRED REPOSITORY STRUCTURE
+============================================================
+
+Create a clean and understandable project structure. Adapt to the real existing repository without needlessly breaking its working paths. The following structure is the target organization; add or remove only when justified and document deviations.
+
+shaurya1233/
+│
+├── README.md
+├── index.html
+├── style.css
+├── script.js
+├── LICENSE
+├── CONTRIBUTING.md
+├── CHANGELOG.md
+├── .gitignore
+├── INSTALLATION_GUIDE.md
+├── FILE_INVENTORY.md
+├── QUALITY_CONTROL.md
+│
+├── assets/
+│   ├── images/
+│   │   ├── hero-banner.svg
+│   │   ├── welcome.svg
+│   │   ├── developer-mark.svg
+│   │   ├── footer-art.svg
+│   │   └── portfolio-preview.svg
+│   │
+│   ├── backgrounds/
+│   │   ├── cyberpunk-grid.svg
+│   │   └── ambient-glow.svg
+│   │
+│   ├── icons/
+│   │   ├── github.svg
+│   │   ├── web.svg
+│   │   ├── code.svg
+│   │   ├── ai.svg
+│   │   └── technology.svg
+│   │
+│   └── README.md
+│
+└── .github/
+    └── FUNDING.yml
+
+Optional folders may include screenshots/, docs/ or source/ if they contain real content and improve maintainability. Do not create empty folders just to match a diagram. Git does not track empty directories. If an optional folder has no actual files, omit it or include a useful README explaining its intended future use.
+
+Do not create fake GIF files or empty image files. If there are no real animated GIF assets, document that no GIF is currently included.
+
+If existing assets are already valid and referenced from the root, you may retain them there rather than moving everything. If you reorganize, update every reference and verify it. Use one clear asset strategy consistently.
+
+============================================================
+15. DOCUMENTATION AND MAINTAINABILITY
+============================================================
+
+README.md:
+The public profile experience, following the requirements above.
+
+INSTALLATION_GUIDE.md:
+Write a complete Android-friendly and desktop-friendly guide covering:
+- Extracting the ZIP.
+- Understanding the repository structure.
+- Replacing README.md safely.
+- Uploading files to the existing GitHub repository.
+- Uploading folders and preserving nested asset paths.
+- Avoiding accidental upload of the ZIP itself as the only repository content.
+- Committing changes to the main branch.
+- Enabling GitHub Pages from the main branch and root folder where appropriate.
+- Confirming that deployment completed.
+- Opening the expected project-site URL.
+- Editing profile text and links.
+- Replacing artwork while preserving filenames or updating references.
+- Adding a real project.
+- Removing optional external statistics.
+- Troubleshooting broken images, 404s, case-sensitive paths and stale caching.
+
+Explain clearly that the README appears on the GitHub profile while GitHub Pages serves the independent website. They are not the same page.
+
+FILE_INVENTORY.md:
+List every delivered file, its purpose, and whether it is required or optional. The inventory must match the actual ZIP. Do not list files that do not exist.
+
+QUALITY_CONTROL.md:
+Report tests actually performed, results, limitations and items not tested. Distinguish source-level checks from real browser/device testing. Include a table or clear checklist with PASS, FAIL, NOT TESTED or NOT APPLICABLE. Do not mark a test PASS without evidence.
+
+CHANGELOG.md:
+Include an initial release entry with an accurate date and a concise record of what was added or changed.
+
+CONTRIBUTING.md:
+Document contribution expectations, coding conventions, asset guidelines, accessibility expectations, testing and pull-request process. Do not imply that a formal community already exists.
+
+LICENSE:
+Choose a license only when it is appropriate and the owner's authorization is clear. Do not claim rights to third-party assets. If permission or license choice is uncertain, include a clearly marked license-decision note or a safe, editable template and explain the implications in the documentation. Do not silently invent legal permission.
+
+.gitignore:
+Include sensible exclusions for operating-system clutter, editor files, dependency folders, environment files, logs and build outputs. Do not accidentally ignore required source assets or the README.
+
+.github/FUNDING.yml:
+Only include a valid optional template when it can be completed honestly. Do not invent GitHub Sponsors, Open Collective, Ko-fi, Patreon, custom URLs or usernames. If no funding account is supplied, leave the file out or document how the owner may add it later.
+
+============================================================
+16. CODE QUALITY AND SECURITY
+============================================================
+
+Follow these rules throughout:
+- No passwords, private keys, API tokens, service-account JSON or secrets.
+- No hidden data collection.
+- No unsafe external script injection.
+- No fake authentication or backend code.
+- No unnecessary permissions.
+- No insecure form handling.
+- No misleading analytics.
+- No obfuscated code.
+- No minified source as the only source file.
+- No unused dependencies.
+- No duplicate or contradictory versions of the same asset.
+- No references to missing files.
+- No broken internal links.
+- No placeholder links such as href="#" unless they are intentional in-page anchors.
+- No controls that do nothing.
+- No unsupported promises about free lifetime third-party services.
+
+HTML:
+- Use semantic elements.
+- Include language attribute.
+- Include charset and viewport.
+- Avoid duplicate IDs.
+- Ensure valid nesting.
+- Provide useful page title and metadata.
+
+CSS:
+- Keep styles organized by section/component.
+- Avoid excessive !important declarations.
+- Avoid brittle absolute positioning for core layout.
+- Use consistent variables.
+- Check responsive overflow.
+
+JavaScript:
+- Use clear functions and event handling.
+- Guard optional elements.
+- Avoid console errors.
+- Avoid direct eval or dynamic code execution.
+- Keep functionality understandable and maintainable.
+
+SVG:
+- Parse as XML.
+- Avoid invalid namespaces.
+- Avoid unsafe embedded scripts.
+- Keep viewBox and dimensions correct.
+
+Markdown:
+- Check code fences and nesting.
+- Check every local image reference.
+- Check every profile/repository link.
+- Keep GitHub rendering constraints in mind.
+
+============================================================
+17. VERIFICATION PLAN — TEST WHAT YOU CAN, REPORT WHAT YOU CANNOT
+============================================================
+
+Before packaging, run a real quality-control pass.
+
+A. FILE AND STRUCTURE AUDIT
+- Confirm all required files exist.
+- Confirm no accidental temporary files are included.
+- Confirm there are no empty source files.
+- Confirm inventory matches actual contents.
+
+B. HTML VALIDATION
+- Parse index.html if an HTML parser is available.
+- Check for malformed nesting, duplicate IDs and missing required metadata.
+- Confirm stylesheet and script paths exist.
+
+C. CSS CHECK
+- Use a real CSS parser or validator if available.
+- At minimum, check balanced braces and obvious syntax errors.
+- Do not present a brace-count check as complete CSS validation.
+
+D. JAVASCRIPT CHECK
+- Run a syntax checker such as Node.js --check if available.
+- If Node.js is unavailable, state that JavaScript syntax checking was not performed.
+- Test null-safe behavior by inspecting selectors and optional elements.
+
+E. SVG CHECK
+- Parse each SVG as XML.
+- Confirm it has sensible dimensions or a viewBox.
+- Check for missing files referenced from SVGs.
+
+F. LINK AND ASSET AUDIT
+- Extract all local HTML, CSS, JS and README asset references.
+- Resolve relative paths from the correct file location.
+- Check case-sensitive spelling.
+- Confirm each local reference points to a real file inside the repository.
+- Check internal anchor targets.
+- Identify remote links that are optional or service-dependent.
+- Never count an unverified external image as a successful local asset.
+
+G. RESPONSIVE REVIEW
+- If a real browser is available, inspect at least a narrow mobile viewport and a desktop viewport.
+- Check for horizontal overflow, clipped text, broken navigation and illegible contrast.
+- If no browser is available, state that visual browser testing was not performed. Do not pretend that a source inspection equals device testing.
+
+H. README REVIEW
+- Preview the Markdown if a renderer is available.
+- Check local images and links.
+- Manually inspect for excessively wide tables, broken badges and raw HTML that GitHub may sanitize.
+- Do not claim a full GitHub rendering test unless the actual rendered GitHub page was checked.
+
+I. ZIP REVIEW
+- Create the exact required ZIP file.
+- Re-open it with a ZIP library/tool.
+- Test archive integrity.
+- List archive contents and compare with FILE_INVENTORY.md.
+- Confirm README.md and index.html are at the intended repository root inside the ZIP.
+- Confirm the archive does not contain an accidental extra parent directory unless explicitly intended and documented.
+
+J. FINAL STATUS
+Use accurate labels:
+- PASS: directly tested and passed.
+- FAIL: tested and failed.
+- NOT TESTED: could not be checked.
+- OPTIONAL: not essential to core operation.
+
+============================================================
+18. ZIP PACKAGING — EXACT OUTPUT REQUIREMENTS
+============================================================
+
+Create a complete project folder named shaurya1233 or another clearly documented root folder, then package the full repository into:
+
+SHAURYA1233_GOD_MODE_CYBERPUNK.zip
+
+The ZIP must include:
+- README.md
+- index.html
+- style.css
+- script.js
+- All local image and SVG assets referenced by those files.
+- LICENSE or an explicitly documented license decision file.
+- CONTRIBUTING.md
+- CHANGELOG.md
+- .gitignore
+- INSTALLATION_GUIDE.md
+- FILE_INVENTORY.md
+- QUALITY_CONTROL.md
+- .github/FUNDING.yml only if valid and appropriate.
+
+Do not include:
+- The user's private credentials.
+- Hidden environment files containing secrets.
+- Temporary screenshots used only for internal checking unless requested.
+- Node modules or unrelated build caches.
+- Duplicate old builds that create confusion.
+- A ZIP nested inside itself.
+- Empty placeholder image files.
+
+Verify the exact path and existence of the final ZIP before sharing a download link. Never invent a sandbox path. Do not rename the file in the final response unless the actual archive was renamed and verified.
+
+============================================================
+19. DEFINITION OF DONE — ACCEPTANCE CHECKLIST
+============================================================
+
+The task is complete only when all applicable points below have been addressed:
+
+IDENTITY AND CONTENT
+[ ] Uses the correct username shaurya1233.
+[ ] Uses Shaurya Mittal as the display name.
+[ ] Uses accurate role and interest descriptions.
+[ ] Contains no fabricated skills, experience or achievements.
+[ ] Does not expose private information.
+
+README
+[ ] Looks like a carefully designed premium developer identity.
+[ ] Reads cleanly on mobile and desktop widths.
+[ ] Uses GitHub-compatible Markdown/HTML.
+[ ] Contains no JavaScript/CSS execution claims.
+[ ] Every local image reference resolves to a real file.
+[ ] Every important link points to a real destination.
+[ ] External statistics are optional and honestly documented.
+[ ] No broken image placeholders remain in the final local-reference audit.
+
+WEBSITE
+[ ] index.html exists at the correct Pages root.
+[ ] style.css is loaded correctly.
+[ ] script.js is loaded correctly.
+[ ] All local website assets resolve.
+[ ] Navigation works with keyboard and touch.
+[ ] Main content remains accessible without JavaScript.
+[ ] No horizontal overflow is present in tested viewports.
+[ ] No fake contact delivery or backend functionality exists.
+[ ] Reduced-motion preferences are respected.
+
+ASSETS
+[ ] Artwork is original or properly licensed.
+[ ] SVGs parse successfully.
+[ ] Image paths match actual filenames and case.
+[ ] No empty or fake image files exist.
+[ ] Fallbacks are provided for unreliable remote services.
+
+DOCUMENTATION
+[ ] Installation guide covers Android and desktop use.
+[ ] GitHub Pages and profile README are explained separately.
+[ ] File inventory matches the actual final repository.
+[ ] Quality-control report describes genuine tests and limitations.
+[ ] Changelog and contribution guide are present.
+[ ] License handling is honest and appropriate.
+
+DELIVERY
+[ ] Full repository has been created.
+[ ] ZIP archive has been created with the exact requested filename.
+[ ] ZIP integrity has been tested.
+[ ] ZIP contents match the intended repository.
+[ ] Final download link points to the verified archive.
+
+============================================================
+20. FINAL RESPONSE FORMAT
+============================================================
+
+After completing the build, respond with a concise but useful delivery report. Do not dump the entire source code into the chat.
+
+The final response must include:
+1. A direct download link to SHAURYA1233_GOD_MODE_CYBERPUNK.zip.
+2. A short summary of what is inside.
+3. The number of files included, based on the actual archive listing.
+4. A brief list of the major repaired issues, especially broken README images and path mismatches, only if they were actually found and fixed.
+5. A clear distinction between automated checks performed and manual browser/device tests not performed.
+6. The exact next step for uploading the finished files to the existing repository.
+7. A reminder that GitHub Pages deployment must be enabled and confirmed separately if it was not performed.
+
+Do not claim that you modified the live GitHub repository unless you had authorized access and actually committed the changes. Creating a ZIP is not the same as uploading it to GitHub. Preparing a Pages-ready website is not the same as deploying it.
+
+============================================================
+21. FINAL CREATIVE STANDARD
+============================================================
+
+The finished result should feel like a singular, carefully crafted digital identity rather than an overdecorated collection of effects.
+
+Imagine a midnight interface designed by an elite digital product studio: a quiet black canvas, a precise neon-green identity mark, cyan technical details, a rare ultraviolet accent, excellent typography, an atmospheric custom illustration, a clean layout and genuinely useful content.
+
+The first screen should immediately communicate who Shaurya Mittal is, what he is interested in building and where to explore his work. The rest of the profile should reward scrolling without overwhelming the visitor. The independent website should extend the same visual identity while behaving like a proper, accessible website.
+
+Be bold in visual design, restrained in claims, rigorous in implementation and transparent in testing.
+
+Do not confuse “more effects” with “better design”. Do not confuse a long README with a strong README. Do not confuse a file existing with a feature working. Do not confuse a successful ZIP operation with a deployed website.
+
+BUILD THE COMPLETE PROJECT.
+AUDIT THE EXISTING FILES.
+REPAIR EVERY VERIFIED BROKEN PATH.
+CREATE ORIGINAL, CONSISTENT ARTWORK.
+MAKE THE README GITHUB-COMPATIBLE.
+MAKE THE PORTFOLIO FUNCTIONAL AND RESPONSIVE.
+VERIFY WHAT CAN ACTUALLY BE VERIFIED.
+PACKAGE THE COMPLETE REPOSITORY.
+DELIVER THE VERIFIED ZIP.
+
+PROJECT OWNER: SHAURYA MITTAL
+GITHUB: https://github.com/shaurya1233
+REPOSITORY: https://github.com/shaurya1233/shaurya1233
+CODENAME: GOD MODE — CYBERPUNK ASCENSION
+FINAL ZIP: SHAURYA1233_GOD_MODE_CYBERPUNK.zip
+
+END OF MASTER BUILD PROMPT

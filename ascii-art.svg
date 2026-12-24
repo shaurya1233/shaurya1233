@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="170" viewBox="0 0 700 170"><rect width="700" height="170" rx="12" fill="#080c11"/><text x="350" y="75" text-anchor="middle" font-family="monospace" font-size="54" font-weight="bold" fill="#39ff14">[ SHAURYA ]</text><text x="350" y="115" text-anchor="middle" font-family="monospace" font-size="14" letter-spacing="5" fill="#00f5ff">DIGITAL WORKSPACE / 1233</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="title">
+  <title id="title">Abstract ASCII-style S monogram</title>
+  <rect width="720" height="300" rx="8" fill="#080D12" stroke="#213A44"/>
+  <g fill="#39FF14" font-family="monospace" font-size="18" letter-spacing="4" opacity=".85">
+    <text x="55" y="80">███████╗</text><text x="55" y="111">██╔════╝</text><text x="55" y="142">███████╗</text><text x="55" y="173">╚════██║</text><text x="55" y="204">███████║</text><text x="55" y="235">╚══════╝</text>
+  </g>
+  <g fill="#7E8995" font-family="monospace" font-size="12"><text x="390" y="118">SHAURYA / 1233</text><text x="390" y="150">LEARN. BUILD. REFINE.</text></g>
+  <path d="M390 176H640" stroke="#00F5FF" stroke-opacity=".5"/>
+</svg>

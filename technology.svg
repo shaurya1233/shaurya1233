@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Technology"><rect width="96" height="96" rx="18" fill="#0b1118" stroke="#00f5ff"/><path d="M48 15 78 32v32L48 81 18 64V32z" fill="none" stroke="#39ff14" stroke-width="3"/><path d="m48 15 0 33 30-16M48 48 18 32m30 16v33" stroke="#00f5ff" stroke-width="2"/><circle cx="48" cy="48" r="6" fill="#9d4edd"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72" role="img" aria-labelledby="title">
+  <title id="title">Technology exploration</title>
+  <rect x="1" y="1" width="70" height="70" rx="8" fill="#0D141C" stroke="#1C3540"/>
+  <g fill="none" stroke="#39FF14" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M36 8 62 23v26L36 64 10 49V23Z"/><path d="m36 20 15 9v15l-15 9-15-9V29Z"/><circle cx="36" cy="36" r="4"/></g>
+  <circle cx="60" cy="12" r="2" fill="#00F5FF"/>
+</svg>

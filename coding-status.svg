@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="150" viewBox="0 0 700 150"><rect width="700" height="150" rx="12" fill="#080c11" stroke="#39ff14" stroke-opacity=".35"/><circle cx="34" cy="35" r="6" fill="#39ff14"/><text x="55" y="40" font-family="monospace" font-size="15" fill="#39ff14">CURRENT MODE</text><text x="34" y="88" font-family="monospace" font-size="24" fill="#f4f7fa">LEARNING / BUILDING / REFINING</text><text x="34" y="120" font-family="monospace" font-size="12" fill="#8b949e">STATUS IS A SNAPSHOT, NOT A LIVE TRACKER</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-labelledby="title desc">
+  <title id="title">Working philosophy card</title><desc id="desc">A static three-step learning and building sequence, not a live activity indicator.</desc>
+  <rect x="1" y="1" width="898" height="258" rx="8" fill="#090D12" stroke="#203943"/>
+  <text x="30" y="42" fill="#7E8995" font-family="monospace" font-size="13" letter-spacing="2">WORKING LOOP / EDITORIAL CARD</text>
+  <g font-family="system-ui,sans-serif" font-weight="600" font-size="29">
+    <text x="54" y="145" fill="#39FF14">LEARN</text><text x="332" y="145" fill="#00F5FF">BUILD</text><text x="604" y="145" fill="#F4F7FA">REFINE</text>
+  </g>
+  <g fill="none" stroke="#59717D" stroke-width="1.5"><path d="M188 135H290l-12-8m12 8-12 8M468 135H565l-12-8m12 8-12 8"/></g>
+  <text x="54" y="190" fill="#7E8995" font-family="monospace" font-size="12">DISCOVER</text><text x="332" y="190" fill="#7E8995" font-family="monospace" font-size="12">MAKE IT REAL</text><text x="604" y="190" fill="#7E8995" font-family="monospace" font-size="12">MAKE IT BETTER</text>
+</svg>
