@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72" role="img" aria-labelledby="title">
-  <title id="title">Terminal</title>
-  <rect x="1" y="1" width="70" height="70" rx="8" fill="#0D141C" stroke="#1C3540"/>
-  <g fill="none" stroke="#39FF14" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="12" width="54" height="48" rx="3"/><path d="M9 24h54M20 34l8 7-8 7m17 0h13"/></g>
-  <circle cx="60" cy="12" r="2" fill="#00F5FF"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-label="Terminal"><rect x="8" y="13" width="80" height="70" rx="10" fill="#0b1118" stroke="#00f5ff"/><path d="M8 31h80" stroke="#00f5ff" stroke-opacity=".6"/><path d="m25 44 12 10-12 10m20 0h25" fill="none" stroke="#39ff14" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>

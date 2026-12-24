@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" aria-hidden="true">
-  <defs><pattern id="ag" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#00F5FF" stroke-opacity=".14"/></pattern></defs>
-  <rect width="640" height="360" fill="#050608"/><rect width="640" height="360" fill="url(#ag)"/>
-  <path d="M0 250L170 210 310 240 480 120 640 155" fill="none" stroke="#39FF14" stroke-opacity=".55"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300"><defs><pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#00f5ff" stroke-opacity=".2"/></pattern></defs><rect width="600" height="300" fill="url(#g)"/><path d="M0 150H600" stroke="#39ff14" stroke-opacity=".6"><animate attributeName="opacity" values=".2;.8;.2" dur="4s" repeatCount="indefinite"/></path></svg>

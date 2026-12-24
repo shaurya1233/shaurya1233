@@ -1,18 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480" role="img" aria-labelledby="title desc">
-  <title id="title">Shaurya Mittal monogram</title>
-  <desc id="desc">An abstract geometric S monogram in neon green, cyan, and violet on a deep midnight background. This is an illustration, not a portrait.</desc>
-  <defs>
-    <radialGradient id="glow"><stop stop-color="#39FF14" stop-opacity=".18"/><stop offset="1" stop-color="#050608" stop-opacity="0"/></radialGradient>
-    <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#39FF14"/><stop offset=".56" stop-color="#00F5FF"/><stop offset="1" stop-color="#9D4EDD"/></linearGradient>
-    <pattern id="mesh" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#00F5FF" stroke-opacity=".11"/></pattern>
-  </defs>
-  <circle cx="240" cy="240" r="225" fill="#080D12" stroke="#1D3540"/>
-  <circle cx="240" cy="240" r="205" fill="url(#mesh)"/>
-  <circle cx="240" cy="240" r="184" fill="url(#glow)"/>
-  <circle cx="240" cy="240" r="166" fill="none" stroke="#00F5FF" stroke-opacity=".22"/>
-  <circle cx="240" cy="240" r="145" fill="none" stroke="#39FF14" stroke-opacity=".38" stroke-dasharray="3 10"/>
-  <path d="M170 152H300L325 178V208H286V192H194V224H286L325 263V306L294 337H166L145 315V278H185V299H277V275H189L151 238V183Z" fill="none" stroke="url(#stroke)" stroke-width="12" stroke-linejoin="bevel"/>
-  <path d="M126 240H160M320 240H354M240 110V144M240 336V370" stroke="#00F5FF" stroke-opacity=".55"/>
-  <g fill="#39FF14"><circle cx="240" cy="64" r="3"/><circle cx="416" cy="240" r="3"/><circle cx="240" cy="416" r="3"/><circle cx="64" cy="240" r="3"/></g>
-  <text x="240" y="397" fill="#7E8995" font-family="monospace" font-size="13" letter-spacing="4" text-anchor="middle">SHAURYA / 1233</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-labelledby="t"><title id="t">Abstract SHAURYA developer avatar</title><defs><linearGradient id="g"><stop stop-color="#39ff14"/><stop offset="1" stop-color="#00f5ff"/></linearGradient></defs><rect width="240" height="240" rx="24" fill="#080d12"/><circle cx="120" cy="120" r="91" fill="none" stroke="#9d4edd" stroke-opacity=".5" stroke-dasharray="4 8"/><circle cx="120" cy="120" r="72" fill="none" stroke="url(#g)" stroke-width="2"/><path d="M120 38l70 82-70 82-70-82z" fill="#0c151b" stroke="#39ff14" stroke-opacity=".5"/><text x="120" y="145" text-anchor="middle" fill="#39ff14" font-family="monospace" font-size="76" font-weight="bold">S</text><path d="M20 120h32m136 0h32M120 20v32m0 136v32" stroke="#00f5ff" stroke-opacity=".7"/></svg>

@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="120" viewBox="0 0 600 120" aria-hidden="true">
-  <defs><pattern id="s" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#00F5FF" stroke-opacity=".16"/></pattern></defs>
-  <rect width="600" height="120" fill="url(#s)"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="120" viewBox="0 0 800 120"><defs><pattern id="s" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#00f5ff" stroke-opacity=".18"/></pattern></defs><rect width="800" height="120" fill="url(#s)"/></svg>

@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
-  <title id="title">S monogram favicon</title>
-  <rect width="64" height="64" rx="9" fill="#050608" stroke="#39FF14"/>
-  <path d="M45 15H23l-6 6v8l6 6h18v8l-6 6H17" fill="none" stroke="#39FF14" stroke-width="5" stroke-linejoin="bevel"/>
-  <path d="M44 15 17 49" stroke="#00F5FF" stroke-width="1.4" opacity=".7"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#050608" stroke="#39ff14"/><path d="M15 15h34v7H23v8h22v7H23v12h-8z" fill="#39ff14"/><path d="M42 42h8v8h-8z" fill="#00f5ff"/></svg>
