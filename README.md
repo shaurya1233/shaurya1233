@@ -1,160 +1,46 @@
-<div align="center">
+<img src="header.svg" width="100%" alt="header">
 
-<img src="assets/header.svg" alt="SHAURYA MITTAL — Cyberpunk developer banner" width="100%">
+<p align="center"><a href="https://shaurya1233.github.io/NOUMEN/"><img src="https://img.shields.io/badge/PORTFOLIO-22e6ff?style=for-the-badge&labelColor=070914" alt="PORTFOLIO"></a> <a href="https://shaurya1233.github.io/OBSIDIAN-DEVELOPERS-Z/"><img src="https://img.shields.io/badge/OBSIDIAN_DEVELOPERS-8b5cf6?style=for-the-badge&labelColor=070914" alt="OBSIDIAN_DEVELOPERS"></a> <a href="https://shaurya-retroworld.vercel.app/"><img src="https://img.shields.io/badge/RETROWORLD-ff3d9a?style=for-the-badge&labelColor=070914" alt="RETROWORLD"></a> </p>
 
-<a href="https://github.com/shaurya1233"><img src="https://img.shields.io/badge/GITHUB-SHAURYA1233-39FF14?style=for-the-badge&logo=github&logoColor=white&labelColor=080B10" alt="GitHub profile"></a>
-<img src="https://img.shields.io/badge/STATUS-INDEPENDENT%20BUILDER-00F5FF?style=for-the-badge&labelColor=080B10" alt="Independent builder">
-<img src="https://img.shields.io/badge/FOCUS-WEB%20%2F%20AI%20%2F%20TECH-9D4EDD?style=for-the-badge&labelColor=080B10" alt="Focus areas">
+<img src="system-info.svg" width="100%" alt="system info">
 
-<br>
+<img src="section-divider.svg" width="100%" alt="section divider">
 
-<img src="assets/welcome.svg" alt="Welcome to my digital workspace" width="82%">
+<img src="terminal.svg" width="100%" alt="terminal">
 
-# `SHAURYA MITTAL`
+## ⚡ Tech stack
 
-### Independent Developer · Web Developer · AI & Technology Enthusiast
+<p align="center"><img src="https://skillicons.dev/icons?i=html,css,js,python,threejs,firebase,git,github,vscode&perline=5" alt="HTML, CSS, JavaScript, Python, Three.js, Firebase, Git, GitHub, VS Code"></p>
 
-*Building thoughtful digital experiences, exploring emerging technology, and learning by making.*
+<img src="web.svg" width="100%" alt="web">
 
-[**Explore the portfolio**](https://shaurya1233.github.io/shaurya1233/) · [GitHub profile](https://github.com/shaurya1233) · [Repositories](https://github.com/shaurya1233?tab=repositories)
+<img src="ai.svg" width="100%" alt="ai">
 
-</div>
+<img src="section-divider.svg" width="100%" alt="section divider">
 
----
+## 🚀 Featured builds
 
-<img src="assets/section-divider.svg" alt="" width="100%">
+| Project | About |
+|---|---|
+| [**Obsidian Developers**](https://shaurya1233.github.io/OBSIDIAN-DEVELOPERS-Z/) | Engineering studio website |
+| [**NOUMEN**](https://shaurya1233.github.io/NOUMEN/) | Main portfolio |
+| [**RetroWorld**](https://shaurya-retroworld.vercel.app/) | Classic vintage retro website |
 
-## `01 / SYSTEM IDENTITY`
 
-<img align="right" src="assets/avatars/developer-avatar.svg" width="178" alt="Abstract neon developer avatar">
+<img src="terminal-dashboard.svg" width="100%" alt="terminal dashboard">
 
-```text
-┌──────────────────────────────────────────────────────────┐
-│  IDENTITY.RUNTIME                                         │
-├──────────────────────────────────────────────────────────┤
-│  OPERATOR      : SHAURYA MITTAL                           │
-│  HANDLE        : @shaurya1233                             │
-│  DESIGNATION   : INDEPENDENT DEVELOPER                    │
-│  INTERESTS     : WEB / AI / SOFTWARE / TECHNOLOGY         │
-│  MODE          : LEARN → BUILD → REFINE                   │
-│  DIRECTIVE     : MAKE THE USEFUL, MAKE IT BEAUTIFUL       │
-└──────────────────────────────────────────────────────────┘
-```
+<img src="waveform.svg" width="100%" alt="waveform">
 
-I’m an independent developer interested in the intersection of **web experiences, AI, and practical technology**. I enjoy exploring how interfaces work, turning ideas into usable projects, and refining the small details that make software feel considered.
+## 📊 GitHub activity
 
-This profile is a living workbench: experiments, learning notes, and projects will evolve as I build.
+<p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shaurya1233&theme=radical" width="100%" alt="GitHub profile details"><br>
+<img src="https://streak-stats.demolab.com/?user=shaurya1233&theme=radical&hide_border=true" alt="Contribution streak"><br>
+<img src="https://komarev.com/ghpvc/?username=shaurya1233&style=for-the-badge&color=ff3d9a" alt="Profile views"></p>
 
-<img src="assets/section-divider.svg" alt="" width="100%">
+## 🐍 Contribution snake
 
-## `02 / ABOUT`
+<p align="center"><img src="https://raw.githubusercontent.com/shaurya1233/shaurya1233/output/snake.svg" width="100%" alt="Snake eating my contribution graph"></p>
 
-- **Currently exploring:** modern frontend development, JavaScript, AI tools, and software fundamentals.
-- **I value:** clarity, accessibility, performance, curiosity, and thoughtful visual design.
-- **My approach:** understand the problem, build a focused version, test it, then improve it.
-- **Open to:** constructive feedback, learning opportunities, and collaborating on suitable projects.
+<img src="neon-frame.svg" width="100%" alt="neon frame">
 
-> `A good interface feels effortless because the thinking behind it was deliberate.`
-
-## `03 / TECH STACK`
-
-The icons below represent technologies and areas I’m exploring—not a claim of professional mastery.
-
-<div align="center">
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="assets/icons/web.svg" width="76" alt="Web development"></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="assets/icons/code.svg" width="76" alt="JavaScript and code"></a>
-<a href="https://github.com"><img src="assets/icons/github.svg" width="76" alt="GitHub"></a>
-<a href="https://developer.mozilla.org/"><img src="assets/icons/technology.svg" width="76" alt="Technology"></a>
-<a href="https://www.tensorflow.org/"><img src="assets/icons/ai.svg" width="76" alt="Artificial intelligence"></a>
-
-</div>
-
-<div align="center">
-
-![HTML](https://img.shields.io/badge/HTML5-Exploring-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-Exploring-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-Exploring-F7DF1E?style=flat-square&logo=javascript&logoColor=111)
-![GitHub](https://img.shields.io/badge/GitHub-Workflow-181717?style=flat-square&logo=github)
-![AI](https://img.shields.io/badge/AI-Curious-9D4EDD?style=flat-square)
-
-</div>
-
-<img src="assets/section-divider.svg" alt="" width="100%">
-
-## `04 / GITHUB TELEMETRY`
-
-These cards are generated by third-party services and may be temporarily unavailable or rate-limited. They reflect public GitHub data where supported; they are not manually invented metrics.
-
-<div align="center">
-
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shaurya1233&show_icons=true&hide_border=true&bg_color=080B10&title_color=39FF14&icon_color=00F5FF&text_color=E6EDF3&ring_color=9D4EDD&include_all_commits=true" alt="GitHub account statistics">
-</a>
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shaurya1233&layout=compact&hide_border=true&bg_color=080B10&title_color=39FF14&text_color=E6EDF3" alt="Most used public repository languages">
-</a>
-
-<br>
-
-<a href="https://github.com/DenverCoder1/github-readme-streak-stats">
-  <img src="https://streak-stats.demolab.com?user=shaurya1233&theme=transparent&hide_border=true&background=080B10&ring=39FF14&fire=00F5FF&currStreakLabel=39FF14&sideLabels=8B949E&dates=8B949E&currStreakNum=F4F7FA&sideNums=F4F7FA" alt="GitHub contribution streak">
-</a>
-
-<br>
-
-<a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shaurya1233&bg_color=080B10&color=E6EDF3&line=39FF14&point=00F5FF&area=true&hide_border=true" width="100%" alt="Public GitHub contribution activity graph">
-</a>
-
-<br>
-
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=shaurya1233&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub profile trophies">
-</a>
-
-</div>
-
-**Service notes:** Stats, streak, activity, and trophy images are external image services. They can have outages, caching delays, API limits, or theme changes. GitHub's own profile remains the source of truth. The visitor counter is intentionally not embedded: third-party counters can track visits and may expose visitor metadata. Add one only after reviewing its privacy policy and deciding that tracking is appropriate.
-
-<img src="assets/section-divider.svg" alt="" width="100%">
-
-## `05 / SELECTED BUILDS`
-
-A curated space for projects. Replace these starter entries with real repositories as they become ready—no project metrics or accomplishments are fabricated.
-
-| Project | What it is | Status |
-|:--|:--|:--|
-| **Cyberpunk Profile** | This profile README and its custom visual identity. | Active |
-| **Portfolio Website** | A responsive home for selected work and experiments. | In progress |
-| **Future Experiments** | A space for small web, AI, and technology explorations. | Evolving |
-
-[Browse all repositories →](https://github.com/shaurya1233?tab=repositories)
-
-### Project preview
-
-<img src="assets/terminal/terminal-dashboard.svg" width="100%" alt="Custom terminal dashboard illustration">
-
-## `06 / CONNECT`
-
-<div align="center">
-
-<a href="https://github.com/shaurya1233"><img src="assets/icons/github.svg" width="54" alt="GitHub"></a>
-
-**GitHub:** [@shaurya1233](https://github.com/shaurya1233)
-
-For now, GitHub is the public contact point. No private email address or phone number is published here.
-
-</div>
-
-<img src="assets/footer.svg" alt="Thank you for visiting" width="100%">
-
-<div align="center">
-
-### `END OF TRANSMISSION // THANK YOU FOR VISITING`
-
-*Stay curious. Keep building. Leave things better than you found them.*
-
-<sub>Designed as an evolving digital identity · SHAURYA1233 · GOD MODE / CYBERPUNK ASCENSION</sub>
-
-</div>
+<img src="footer.svg" width="100%" alt="footer">
